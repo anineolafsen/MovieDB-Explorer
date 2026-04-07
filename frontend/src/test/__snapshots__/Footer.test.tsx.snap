@@ -1,0 +1,27 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`<Footer /> > matches snapshot 1`] = `
+<DocumentFragment>
+  <footer
+    class="MuiBox-root css-9xzodv"
+  >
+    <p
+      class="MuiTypography-root MuiTypography-body2 css-1wle3ir-MuiTypography-root"
+    >
+      Made with 
+      <svg
+        aria-hidden="true"
+        class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-p2f0m5-MuiSvgIcon-root"
+        data-testid="FavoriteIcon"
+        focusable="false"
+        viewBox="0 0 24 24"
+      >
+        <path
+          d="m12 21.35-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54z"
+        />
+      </svg>
+       by Group 36
+    </p>
+  </footer>
+</DocumentFragment>
+`;

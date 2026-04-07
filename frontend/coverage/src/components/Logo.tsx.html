@@ -1,0 +1,334 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for src/components/Logo.tsx</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../prettify.css" />
+    <link rel="stylesheet" href="../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../index.html">All files</a> / <a href="index.html">src/components</a> Logo.tsx</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">98.33% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>59/60</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">85.71% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>6/7</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>0/0</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">98.33% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>59/60</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line high'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a></td><td class="line-coverage quiet"><span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">import * as React from "react";
+import { useTheme } from "@mui/material/styles";
+&nbsp;
+export type LogoProps = React.SVGAttributes&lt;SVGSVGElement&gt; &amp; {
+  title?: string;
+  color?: string; // CurrentColor for "MOVIES"
+  height?: number | string;
+  width?: number | string;
+  accentColor?: string; // override for T36 + dot
+};
+&nbsp;
+const Logo = React.forwardRef&lt;SVGSVGElement, LogoProps&gt;(
+  (
+    {
+      title = "T36 Movies",
+      color,
+      height = 32,
+      width,
+      style,
+      accentColor,
+      ...rest
+    },
+    ref
+  ) =&gt; {
+    const theme = useTheme();
+    const decorative = !title;
+&nbsp;
+    // Makes the "MOVIES" part currentColor
+    const mergedStyle: React.CSSProperties | undefined = <span class="branch-0 cbranch-no" title="branch not covered" >color</span>
+<span class="cstat-no" title="statement not covered" >      ? { color, ...(style as React.CSSProperties) }</span>
+      : (style as React.CSSProperties);
+&nbsp;
+    // Accent color for T36 + dot comes from the active theme if not provided
+    const accent = accentColor ?? theme.palette.primary.main;
+&nbsp;
+    return (
+      &lt;svg
+        ref={ref}
+        viewBox="0 0 700 120"
+        xmlns="http://www.w3.org/2000/svg"
+        width={width}
+        height={height}
+        preserveAspectRatio="xMidYMid meet"
+        style={mergedStyle}
+        role="img"
+        aria-label={decorative ? undefined : title}
+        aria-hidden={decorative || undefined}
+        focusable={false}
+        {...rest}
+      &gt;
+        {title ? &lt;title&gt;{title}&lt;/title&gt; : null}
+&nbsp;
+        {/* MOVIES – follows currentColor */}
+        &lt;g id="movie" fill="currentColor"&gt;
+          &lt;g&gt;
+            &lt;path d="M330.93,12.81v94.37h-21.45l-.03-63.71-8.54,63.71h-15.21l-9.01-62.25-.03,62.25h-21.45V12.81h31.75c.94,5.67,1.91,12.36,2.91,20.06l3.48,24.01,5.64-44.07h31.93Z" /&gt;
+            &lt;path d="M396.86,68.07c0,9.48-.22,16.2-.67,20.14-.45,3.94-1.85,7.55-4.2,10.81-2.35,3.26-5.53,5.77-9.53,7.52-4,1.75-8.67,2.62-13.99,2.62s-9.59-.83-13.61-2.48c-4.02-1.65-7.26-4.13-9.7-7.43-2.45-3.3-3.91-6.9-4.37-10.78-.47-3.89-.7-10.69-.7-20.4v-16.15c0-9.48.22-16.19.67-20.14.45-3.94,1.85-7.55,4.2-10.81,2.35-3.26,5.53-5.77,9.53-7.52,4-1.75,8.67-2.62,13.99-2.62,5.05,0,9.59.83,13.61,2.48,4.02,1.65,7.26,4.13,9.71,7.43,2.45,3.3,3.91,6.9,4.37,10.78.46,3.89.7,10.69.7,20.4v16.15ZM372.32,37.06c0-4.39-.24-7.2-.73-8.42-.49-1.22-1.49-1.84-3-1.84-1.28,0-2.26.5-2.94,1.49-.68.99-1.02,3.92-1.02,8.77v44.07c0,5.48.22,8.86.67,10.14.45,1.28,1.49,1.92,3.12,1.92s2.74-.74,3.21-2.22c.47-1.48.7-4.99.7-10.55v-43.37Z" /&gt;
+            &lt;path d="M464.36,12.81l-12.49,94.37h-37.28l-14.18-94.37h25.88c3.01,26,5.16,47.99,6.44,65.99,1.27-18.19,2.61-34.33,4.04-48.44l1.7-17.55h25.88Z" /&gt;
+            &lt;path d="M493.04,12.81v94.37h-24.54V12.81h24.54Z" /&gt;
+            &lt;path d="M502.89,12.81h40.92v18.89h-16.38v17.9h15.33v17.95h-15.33v20.75h18.01v18.89h-42.55V12.81Z" /&gt;
+            &lt;path d="M604.5,41.38h-22.79v-6.99c0-3.26-.29-5.34-.88-6.24-.58-.89-1.55-1.34-2.91-1.34-1.48,0-2.59.6-3.35,1.81-.76,1.21-1.14,3.03-1.14,5.48,0,3.15.42,5.52,1.28,7.12.81,1.59,3.12,3.52,6.94,5.77,10.92,6.48,17.8,11.81,20.64,15.96,2.84,4.16,4.25,10.86,4.25,20.11,0,6.72-.79,11.68-2.36,14.86-1.57,3.19-4.61,5.86-9.12,8.02-4.51,2.16-9.75,3.24-15.74,3.24-6.57,0-12.17-1.24-16.82-3.73-4.64-2.49-7.69-5.65-9.12-9.5-1.44-3.85-2.16-9.31-2.16-16.38v-6.18h22.79v11.48c0,3.54.32,5.81.96,6.82.64,1.01,1.78,1.52,3.41,1.52s2.85-.64,3.64-1.92c.8-1.28,1.2-3.19,1.2-5.71,0-5.56-.76-9.19-2.27-10.9-1.55-1.71-5.38-4.57-11.48-8.57-6.1-4.04-10.14-6.98-12.12-8.8-1.98-1.83-3.62-4.35-4.93-7.58-1.3-3.23-1.95-7.34-1.95-12.36,0-7.23.92-12.51,2.77-15.86,1.85-3.34,4.83-5.95,8.95-7.84,4.12-1.88,9.09-2.83,14.92-2.83,6.37,0,11.8,1.03,16.29,3.09,4.49,2.06,7.46,4.65,8.92,7.78,1.46,3.13,2.19,8.44,2.19,15.94v3.73Z" /&gt;
+          &lt;/g&gt;
+        &lt;/g&gt;
+&nbsp;
+        {/* T36 – themed accent */}
+        &lt;g id="t36" fill={accent}&gt;
+          &lt;g&gt;
+            &lt;path d="M100.63,12.81v18.89h-14.57v75.49h-24.54V31.7h-14.51V12.81h53.63Z" /&gt;
+            &lt;path d="M149.77,53.7c3.58,1.21,6.24,3.18,7.99,5.92,1.75,2.74,2.62,9.17,2.62,19.28,0,7.5-.86,13.33-2.56,17.47-1.71,4.14-4.66,7.29-8.86,9.45s-9.58,3.24-16.15,3.24c-7.46,0-13.32-1.25-17.58-3.76s-7.05-5.58-8.39-9.21c-1.34-3.63-2.01-9.94-2.01-18.92v-7.46h23.55v15.33c0,4.08.24,6.67.73,7.78.49,1.11,1.56,1.66,3.23,1.66,1.83,0,3.03-.7,3.61-2.1s.87-5.05.87-10.96v-6.53c0-3.61-.41-6.26-1.22-7.93-.82-1.67-2.02-2.77-3.61-3.29-1.59-.52-4.68-.83-9.27-.9v-13.7c5.6,0,9.05-.21,10.38-.64,1.32-.43,2.27-1.36,2.86-2.8.58-1.44.87-3.69.87-6.76v-5.25c0-3.3-.34-5.48-1.02-6.53-.68-1.05-1.74-1.57-3.18-1.57-1.63,0-2.75.55-3.35,1.66-.6,1.11-.9,3.47-.9,7.08v7.75h-23.55v-8.04c0-9.02,2.06-15.11,6.18-18.27,4.12-3.17,10.67-4.75,19.64-4.75,11.23,0,18.85,2.19,22.85,6.58,4,4.39,6,10.49,6,18.29,0,5.28-.72,9.1-2.16,11.45-1.44,2.35-3.96,4.49-7.58,6.44Z" /&gt;
+            &lt;path d="M225.37,37.88h-23.55c0-4.39-.05-7.16-.15-8.31-.1-1.15-.56-2.11-1.4-2.89-.84-.78-1.97-1.17-3.41-1.17-1.2,0-2.2.37-2.97,1.11-.78.74-1.22,1.69-1.34,2.86-.12,1.17-.17,3.52-.17,7.05v15.04c1.2-2.53,2.97-4.42,5.3-5.68,2.33-1.26,5.21-1.89,8.63-1.89,4.31,0,8.12,1.17,11.43,3.5,3.3,2.33,5.4,5.13,6.3,8.39.89,3.26,1.34,7.68,1.34,13.23v7.52c0,6.61-.25,11.52-.76,14.75-.51,3.23-1.86,6.21-4.05,8.95-2.2,2.74-5.21,4.87-9.04,6.38-3.83,1.52-8.29,2.27-13.38,2.27-6.33,0-11.52-.87-15.56-2.62-4.04-1.75-7.16-4.26-9.36-7.55-2.2-3.28-3.48-6.73-3.85-10.35-.37-3.61-.55-10.63-.55-21.04v-13.06c0-11.23.17-18.74.5-22.53.33-3.79,1.68-7.37,4.05-10.75,2.37-3.38,5.6-5.92,9.71-7.61,4.1-1.69,8.83-2.54,14.19-2.54,6.61,0,12.03,1.07,16.26,3.21,4.24,2.14,7.27,5.15,9.09,9.04,1.83,3.89,2.74,8.78,2.74,14.69ZM201.82,67.32c0-3.34-.37-5.63-1.11-6.88-.74-1.24-1.94-1.87-3.61-1.87s-2.83.59-3.58,1.78c-.76,1.19-1.14,3.51-1.14,6.97v17.08c0,4.16.36,6.88,1.08,8.16.72,1.28,1.91,1.92,3.58,1.92,1.01,0,2.06-.5,3.15-1.49,1.09-.99,1.63-3.66,1.63-8.02v-17.66Z" /&gt;
+          &lt;/g&gt;
+        &lt;/g&gt;
+&nbsp;
+        {/* Dot – themed accent */}
+        &lt;g id="dot"&gt;
+          &lt;circle fill={accent} cx="637" cy="93.17" r="16" /&gt;
+        &lt;/g&gt;
+      &lt;/svg&gt;
+    );
+  }
+);
+&nbsp;
+export default React.memo(Logo);
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2025-11-14T22:15:06.175Z
+            </div>
+        <script src="../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../sorter.js"></script>
+        <script src="../../block-navigation.js"></script>
+    </body>
+</html>
+    

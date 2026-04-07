@@ -1,0 +1,469 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`<RatingFilter /> > renders and matches snapshot 1`] = `
+<DocumentFragment>
+  <div
+    class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiAccordion-root MuiAccordion-rounded Mui-expanded MuiAccordion-gutters css-1808mag-MuiPaper-root-MuiAccordion-root"
+    style="--Paper-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);"
+  >
+    <h3
+      class="MuiAccordion-heading css-cy7rkm-MuiAccordion-heading"
+    >
+      <button
+        aria-expanded="true"
+        class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-1f1pi2l-MuiButtonBase-root-MuiAccordionSummary-root"
+        tabindex="0"
+        type="button"
+      >
+        <span
+          class="MuiAccordionSummary-content Mui-expanded MuiAccordionSummary-contentGutters css-yfrx4k-MuiAccordionSummary-content"
+        >
+          <p
+            class="MuiTypography-root MuiTypography-body1 css-17d2x7e-MuiTypography-root"
+          >
+            Rating
+          </p>
+        </span>
+        <span
+          class="MuiAccordionSummary-expandIconWrapper Mui-expanded css-1wqf3nl-MuiAccordionSummary-expandIconWrapper"
+        >
+          <svg
+            aria-hidden="true"
+            class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-choj12-MuiSvgIcon-root"
+            data-testid="ExpandMoreIcon"
+            focusable="false"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M16.59 8.59 12 13.17 7.41 8.59 6 10l6 6 6-6z"
+            />
+          </svg>
+        </span>
+      </button>
+    </h3>
+    <div
+      class="MuiCollapse-root MuiCollapse-vertical MuiCollapse-entered css-qr6njo-MuiCollapse-root"
+      style="min-height: 0px;"
+    >
+      <div
+        class="MuiCollapse-wrapper MuiCollapse-vertical css-1x6hinx-MuiCollapse-wrapper"
+      >
+        <div
+          class="MuiCollapse-wrapperInner MuiCollapse-vertical css-1i4ywhz-MuiCollapse-wrapperInner"
+        >
+          <div
+            class="MuiAccordion-region css-at4ued-MuiAccordion-region"
+            role="region"
+          >
+            <div
+              class="MuiAccordionDetails-root css-10sle71-MuiAccordionDetails-root"
+            >
+              <p
+                class="MuiTypography-root MuiTypography-body2 css-qtso9r-MuiTypography-root"
+              >
+                Show movies with at least:
+              </p>
+              <div
+                class="MuiStack-root css-kommd7-MuiStack-root"
+              >
+                <span
+                  class="MuiRating-root MuiRating-sizeMedium css-1xc33vf-MuiRating-root"
+                >
+                  <span
+                    class="MuiRating-decimal css-1czqjfa-MuiRating-decimal"
+                  >
+                    <label
+                      class="css-hlbajn-MuiRating-label"
+                      for="_r_1_-_r_2_"
+                      style="width: 0%; overflow: hidden; position: absolute;"
+                    >
+                      <span
+                        class="MuiRating-icon MuiRating-iconEmpty css-9xw0na-MuiRating-icon"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="MuiSvgIcon-root MuiSvgIcon-fontSizeInherit css-1ckov0h-MuiSvgIcon-root"
+                          data-testid="StarBorderIcon"
+                          focusable="false"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            d="M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24zM12 15.4l-3.76 2.27 1-4.28-3.32-2.88 4.38-.38L12 6.1l1.71 4.04 4.38.38-3.32 2.88 1 4.28L12 15.4z"
+                          />
+                        </svg>
+                      </span>
+                      <span
+                        class="MuiRating-visuallyHidden"
+                      >
+                        0.5 Stars
+                      </span>
+                    </label>
+                    <input
+                      class="MuiRating-visuallyHidden"
+                      id="_r_1_-_r_2_"
+                      name="_r_1_"
+                      type="radio"
+                      value="0.5"
+                    />
+                    <label
+                      class="css-hlbajn-MuiRating-label"
+                      for="_r_1_-_r_3_"
+                    >
+                      <span
+                        class="MuiRating-icon MuiRating-iconEmpty css-9xw0na-MuiRating-icon"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="MuiSvgIcon-root MuiSvgIcon-fontSizeInherit css-1ckov0h-MuiSvgIcon-root"
+                          data-testid="StarBorderIcon"
+                          focusable="false"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            d="M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24zM12 15.4l-3.76 2.27 1-4.28-3.32-2.88 4.38-.38L12 6.1l1.71 4.04 4.38.38-3.32 2.88 1 4.28L12 15.4z"
+                          />
+                        </svg>
+                      </span>
+                      <span
+                        class="MuiRating-visuallyHidden"
+                      >
+                        1 Star
+                      </span>
+                    </label>
+                    <input
+                      class="MuiRating-visuallyHidden"
+                      id="_r_1_-_r_3_"
+                      name="_r_1_"
+                      type="radio"
+                      value="1"
+                    />
+                  </span>
+                  <span
+                    class="MuiRating-decimal css-1czqjfa-MuiRating-decimal"
+                  >
+                    <label
+                      class="css-hlbajn-MuiRating-label"
+                      for="_r_1_-_r_4_"
+                      style="width: 0%; overflow: hidden; position: absolute;"
+                    >
+                      <span
+                        class="MuiRating-icon MuiRating-iconEmpty css-9xw0na-MuiRating-icon"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="MuiSvgIcon-root MuiSvgIcon-fontSizeInherit css-1ckov0h-MuiSvgIcon-root"
+                          data-testid="StarBorderIcon"
+                          focusable="false"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            d="M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24zM12 15.4l-3.76 2.27 1-4.28-3.32-2.88 4.38-.38L12 6.1l1.71 4.04 4.38.38-3.32 2.88 1 4.28L12 15.4z"
+                          />
+                        </svg>
+                      </span>
+                      <span
+                        class="MuiRating-visuallyHidden"
+                      >
+                        1.5 Stars
+                      </span>
+                    </label>
+                    <input
+                      class="MuiRating-visuallyHidden"
+                      id="_r_1_-_r_4_"
+                      name="_r_1_"
+                      type="radio"
+                      value="1.5"
+                    />
+                    <label
+                      class="css-hlbajn-MuiRating-label"
+                      for="_r_1_-_r_5_"
+                    >
+                      <span
+                        class="MuiRating-icon MuiRating-iconEmpty css-9xw0na-MuiRating-icon"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="MuiSvgIcon-root MuiSvgIcon-fontSizeInherit css-1ckov0h-MuiSvgIcon-root"
+                          data-testid="StarBorderIcon"
+                          focusable="false"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            d="M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24zM12 15.4l-3.76 2.27 1-4.28-3.32-2.88 4.38-.38L12 6.1l1.71 4.04 4.38.38-3.32 2.88 1 4.28L12 15.4z"
+                          />
+                        </svg>
+                      </span>
+                      <span
+                        class="MuiRating-visuallyHidden"
+                      >
+                        2 Stars
+                      </span>
+                    </label>
+                    <input
+                      class="MuiRating-visuallyHidden"
+                      id="_r_1_-_r_5_"
+                      name="_r_1_"
+                      type="radio"
+                      value="2"
+                    />
+                  </span>
+                  <span
+                    class="MuiRating-decimal css-1czqjfa-MuiRating-decimal"
+                  >
+                    <label
+                      class="css-hlbajn-MuiRating-label"
+                      for="_r_1_-_r_6_"
+                      style="width: 0%; overflow: hidden; position: absolute;"
+                    >
+                      <span
+                        class="MuiRating-icon MuiRating-iconEmpty css-9xw0na-MuiRating-icon"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="MuiSvgIcon-root MuiSvgIcon-fontSizeInherit css-1ckov0h-MuiSvgIcon-root"
+                          data-testid="StarBorderIcon"
+                          focusable="false"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            d="M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24zM12 15.4l-3.76 2.27 1-4.28-3.32-2.88 4.38-.38L12 6.1l1.71 4.04 4.38.38-3.32 2.88 1 4.28L12 15.4z"
+                          />
+                        </svg>
+                      </span>
+                      <span
+                        class="MuiRating-visuallyHidden"
+                      >
+                        2.5 Stars
+                      </span>
+                    </label>
+                    <input
+                      class="MuiRating-visuallyHidden"
+                      id="_r_1_-_r_6_"
+                      name="_r_1_"
+                      type="radio"
+                      value="2.5"
+                    />
+                    <label
+                      class="css-hlbajn-MuiRating-label"
+                      for="_r_1_-_r_7_"
+                    >
+                      <span
+                        class="MuiRating-icon MuiRating-iconEmpty css-9xw0na-MuiRating-icon"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="MuiSvgIcon-root MuiSvgIcon-fontSizeInherit css-1ckov0h-MuiSvgIcon-root"
+                          data-testid="StarBorderIcon"
+                          focusable="false"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            d="M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24zM12 15.4l-3.76 2.27 1-4.28-3.32-2.88 4.38-.38L12 6.1l1.71 4.04 4.38.38-3.32 2.88 1 4.28L12 15.4z"
+                          />
+                        </svg>
+                      </span>
+                      <span
+                        class="MuiRating-visuallyHidden"
+                      >
+                        3 Stars
+                      </span>
+                    </label>
+                    <input
+                      class="MuiRating-visuallyHidden"
+                      id="_r_1_-_r_7_"
+                      name="_r_1_"
+                      type="radio"
+                      value="3"
+                    />
+                  </span>
+                  <span
+                    class="MuiRating-decimal css-1czqjfa-MuiRating-decimal"
+                  >
+                    <label
+                      class="css-hlbajn-MuiRating-label"
+                      for="_r_1_-_r_8_"
+                      style="width: 0%; overflow: hidden; position: absolute;"
+                    >
+                      <span
+                        class="MuiRating-icon MuiRating-iconEmpty css-9xw0na-MuiRating-icon"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="MuiSvgIcon-root MuiSvgIcon-fontSizeInherit css-1ckov0h-MuiSvgIcon-root"
+                          data-testid="StarBorderIcon"
+                          focusable="false"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            d="M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24zM12 15.4l-3.76 2.27 1-4.28-3.32-2.88 4.38-.38L12 6.1l1.71 4.04 4.38.38-3.32 2.88 1 4.28L12 15.4z"
+                          />
+                        </svg>
+                      </span>
+                      <span
+                        class="MuiRating-visuallyHidden"
+                      >
+                        3.5 Stars
+                      </span>
+                    </label>
+                    <input
+                      class="MuiRating-visuallyHidden"
+                      id="_r_1_-_r_8_"
+                      name="_r_1_"
+                      type="radio"
+                      value="3.5"
+                    />
+                    <label
+                      class="css-hlbajn-MuiRating-label"
+                      for="_r_1_-_r_9_"
+                    >
+                      <span
+                        class="MuiRating-icon MuiRating-iconEmpty css-9xw0na-MuiRating-icon"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="MuiSvgIcon-root MuiSvgIcon-fontSizeInherit css-1ckov0h-MuiSvgIcon-root"
+                          data-testid="StarBorderIcon"
+                          focusable="false"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            d="M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24zM12 15.4l-3.76 2.27 1-4.28-3.32-2.88 4.38-.38L12 6.1l1.71 4.04 4.38.38-3.32 2.88 1 4.28L12 15.4z"
+                          />
+                        </svg>
+                      </span>
+                      <span
+                        class="MuiRating-visuallyHidden"
+                      >
+                        4 Stars
+                      </span>
+                    </label>
+                    <input
+                      class="MuiRating-visuallyHidden"
+                      id="_r_1_-_r_9_"
+                      name="_r_1_"
+                      type="radio"
+                      value="4"
+                    />
+                  </span>
+                  <span
+                    class="MuiRating-decimal css-1czqjfa-MuiRating-decimal"
+                  >
+                    <label
+                      class="css-hlbajn-MuiRating-label"
+                      for="_r_1_-_r_a_"
+                      style="width: 0%; overflow: hidden; position: absolute;"
+                    >
+                      <span
+                        class="MuiRating-icon MuiRating-iconEmpty css-9xw0na-MuiRating-icon"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="MuiSvgIcon-root MuiSvgIcon-fontSizeInherit css-1ckov0h-MuiSvgIcon-root"
+                          data-testid="StarBorderIcon"
+                          focusable="false"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            d="M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24zM12 15.4l-3.76 2.27 1-4.28-3.32-2.88 4.38-.38L12 6.1l1.71 4.04 4.38.38-3.32 2.88 1 4.28L12 15.4z"
+                          />
+                        </svg>
+                      </span>
+                      <span
+                        class="MuiRating-visuallyHidden"
+                      >
+                        4.5 Stars
+                      </span>
+                    </label>
+                    <input
+                      class="MuiRating-visuallyHidden"
+                      id="_r_1_-_r_a_"
+                      name="_r_1_"
+                      type="radio"
+                      value="4.5"
+                    />
+                    <label
+                      class="css-hlbajn-MuiRating-label"
+                      for="_r_1_-_r_b_"
+                    >
+                      <span
+                        class="MuiRating-icon MuiRating-iconEmpty css-9xw0na-MuiRating-icon"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="MuiSvgIcon-root MuiSvgIcon-fontSizeInherit css-1ckov0h-MuiSvgIcon-root"
+                          data-testid="StarBorderIcon"
+                          focusable="false"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            d="M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24zM12 15.4l-3.76 2.27 1-4.28-3.32-2.88 4.38-.38L12 6.1l1.71 4.04 4.38.38-3.32 2.88 1 4.28L12 15.4z"
+                          />
+                        </svg>
+                      </span>
+                      <span
+                        class="MuiRating-visuallyHidden"
+                      >
+                        5 Stars
+                      </span>
+                    </label>
+                    <input
+                      class="MuiRating-visuallyHidden"
+                      id="_r_1_-_r_b_"
+                      name="_r_1_"
+                      type="radio"
+                      value="5"
+                    />
+                  </span>
+                  <label
+                    class="MuiRating-label MuiRating-pristine css-hlbajn-MuiRating-label"
+                  >
+                    <input
+                      class="MuiRating-visuallyHidden"
+                      id="_r_1_-empty"
+                      name="_r_1_"
+                      type="radio"
+                      value=""
+                    />
+                    <span
+                      class="MuiRating-visuallyHidden"
+                    >
+                      Empty
+                    </span>
+                  </label>
+                </span>
+                <p
+                  class="MuiTypography-root MuiTypography-body2 css-qtso9r-MuiTypography-root"
+                >
+                  0.0/5
+                </p>
+              </div>
+              <button
+                class="MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeSmall MuiButton-textSizeSmall MuiButton-colorPrimary MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeSmall MuiButton-textSizeSmall MuiButton-colorPrimary css-10b5frx-MuiButtonBase-root-MuiButton-root"
+                tabindex="0"
+                type="button"
+              >
+                <span
+                  class="MuiButton-icon MuiButton-startIcon MuiButton-iconSizeSmall css-d8i980-MuiButton-startIcon"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1umw9bq-MuiSvgIcon-root"
+                    data-testid="ClearIcon"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+                    />
+                  </svg>
+                </span>
+                Clear
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</DocumentFragment>
+`;

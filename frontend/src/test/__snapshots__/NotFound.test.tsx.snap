@@ -1,0 +1,9 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`<NotFound /> > matches snapshot 1`] = `
+<DocumentFragment>
+  <h1>
+    404 - Page not found
+  </h1>
+</DocumentFragment>
+`;
